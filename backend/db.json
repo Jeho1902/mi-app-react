@@ -1,0 +1,35 @@
+{
+  "name": "auth_db",
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "remember": false
+    }
+  ],
+  "clients": [
+    {
+      "id": 1,
+      "name": "asdasdasdasd",
+      "documentType": "cc",
+      "documentNumber": "123123123",
+      "country": "Colombia",
+      "city": "Manizales",
+      "phone": "3126340015",
+      "address": "Cra 15 #63 B 41",
+      "email": "jhonathanfajardomaldonado@hotmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "code": "1",
+      "name": "g",
+      "price": 12,
+      "iva": 12,
+      "retention": 1
+    }
+  ],
+  "invoices": []
+}
